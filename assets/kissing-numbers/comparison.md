@@ -2,7 +2,7 @@
 
 The figure shows 11D–48D. This page also includes 2D–10D. Each unit direction corresponds to a unit sphere whose center lies twice as far from the origin. The central sphere is omitted.
 
-[Figure (PDF)](kissing-11-48-verified.pdf) · [2D–35D data and verifiers](loopopt-kissing-d02-d35.zip) · [36D–48D starting data](loopopt-kissing-d36-d48.zip) · [45D verification files](45D/README.md) · [PackingStar comparison](#packingstar-ps) · [Earlier experiments](earlier-runs.md)
+[Figure (PDF)](kissing-11-48-verified.pdf) · [2D–35D data and verifiers](loopopt-kissing-d02-d35.zip) · [36D–48D starting data](loopopt-kissing-d36-d48.zip) · [45D coordinates and verifier](https://github.com/YUYING07/LoopOPT/releases/download/kissing-45d-7672849/LoopOPT-45D-7672849.zip) · [PackingStar comparison](#packingstar-ps) · [Earlier experiments](earlier-runs.md)
 
 ## Public lower bounds
 
@@ -55,7 +55,7 @@ The 34 files contain **3,837,440 centers**. Use the [exact data and verifiers](l
 
 ### Compact configurations in 36D–48D
 
-The [compact data archive](loopopt-kissing-d36-d48.zip) contains the public starting configurations, including the original 45D construction. The [45D verification page](45D/README.md) describes the improved construction and exact verifier. Normalize each direction in its specified metric and multiply by two to recover sphere centers.
+The [compact data archive](loopopt-kissing-d36-d48.zip) contains the public starting configurations, including the original 45D construction. The [separate 45D package](https://github.com/YUYING07/LoopOPT/releases/download/kissing-45d-7672849/LoopOPT-45D-7672849.zip) contains the improved coordinates and exact verifier. Normalize each direction in its specified metric and multiply by two to recover sphere centers.
 
 | Dimension | Known Best | Archived points | Gain | Construction |
 | ---: | ---: | ---: | ---: | :--- |
@@ -68,7 +68,7 @@ The [compact data archive](loopopt-kissing-d36-d48.zip) contains the public star
 | 42 | 1,994,382 | 1,994,382 | 0 | [Eighteen families](https://github.com/alexlegeartis/KissingNumbers/tree/67c6e384f2daab9614de948d7a1f05c0234ee72e/verifications/improved/dim42-eighteen-families) |
 | 43 | 2,947,230 | 2,947,230 | 0 | [Coupled displacements](https://github.com/alexlegeartis/KissingNumbers/tree/67c6e384f2daab9614de948d7a1f05c0234ee72e/verifications/improved/dim43-coupled-displacements) |
 | 44 | 4,940,978 | 4,940,978 | 0 | [Rotated section](https://github.com/alexlegeartis/KissingNumbers/tree/67c6e384f2daab9614de948d7a1f05c0234ee72e/verifications/improved/dim43-45-wider-exchanges) |
-| 45 | 7,672,846 | **7,672,849** | **+3** | [LoopOPT construction and verification](45D/README.md) |
+| 45 | 7,672,846 | **7,672,849** | **+3** | [LoopOPT construction and verification](45D/README.md) · [ZIP](https://github.com/YUYING07/LoopOPT/releases/download/kissing-45d-7672849/LoopOPT-45D-7672849.zip) |
 | 46 | 13,387,797 | 13,387,797 | 0 | [Rational heads](https://github.com/alexlegeartis/KissingNumbers/tree/67c6e384f2daab9614de948d7a1f05c0234ee72e/verifications/improved/dim41-46-p48-heads) |
 | 47 | 23,766,960 | 23,766,960 | 0 | [Pless lattice section](loopopt-kissing-d36-d48.zip) |
 | 48 | 52,416,000 | 52,416,000 | 0 | [Pless lattice shell](loopopt-kissing-d36-d48.zip) |

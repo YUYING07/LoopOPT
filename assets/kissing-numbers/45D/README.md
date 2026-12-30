@@ -2,7 +2,7 @@
 
 **Yingying Yu · LoopOPT · December 30, 2026**
 
-[Verifier](verify.py) · [CUDA kernels](kernels.py) · [Data manifest](rays.json) · [SHA-256](SHA256SUMS) · [Verification summary](verification.json)
+[Download the integer coordinates and verifier (419 MiB)](https://github.com/YUYING07/LoopOPT/releases/download/kissing-45d-7672849/LoopOPT-45D-7672849.zip) · [SHA-256](SHA256SUMS) · [Verification summary](verification.json)
 
 LoopOPT raised the 45D lower bound from **7,672,846** to **7,672,849**. We used [Alexey Kravatskiy’s nine-group construction](https://github.com/alexlegeartis/KissingNumbers/tree/67c6e384f2daab9614de948d7a1f05c0234ee72e/verifications/improved/dim45-nine-movable-groups) as the starting point. [Henry Cohn’s table](https://cohn.mit.edu/kissing-numbers/) listed 7,672,846 when we checked on December 30. The exact maximum remains open.
 
@@ -24,8 +24,6 @@ The independent verifier used this integer test on the final rows without relyin
 | **Total** | **29,436,302,051,976** | **0** |
 
 ## Reproduce the check
-
-The full coordinate ZIP is pending upload. The instructions below apply to the complete package.
 
 1. Verify the ZIP against [SHA256SUMS](SHA256SUMS) and extract it. The ZIP includes the upstream MIT license.
 2. Use Python 3.11 or later with NumPy and assertions enabled. For a quick CPU check of the data, metric and two sample pairs, run `python -B verify.py --pair 0 969005 --pair 969006 7672848` in the extracted directory.
