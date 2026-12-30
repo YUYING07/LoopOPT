@@ -6,6 +6,8 @@
 
 ## News
 
+**December 30, 2026** — LoopOPT constructed **7,672,849 points in 45D**, three more than the 7,672,846 listed in [Henry Cohn’s table](https://cohn.mit.edu/kissing-numbers/) when we checked on December 30. An independent integer verifier checked all **29,436,302,051,976** unordered pairs with zero violations. [Download the coordinates and verifier](https://github.com/YUYING07/LoopOPT/releases/download/kissing-45d-7672849/LoopOPT-45D-7672849.zip) · [Verification details](assets/kissing-numbers/45D/README.md)
+
 **December 29, 2026** — [Henry Cohn’s table](https://cohn.mit.edu/kissing-numbers/#20) now credits LoopOPT for the lower bounds in **31–35 dimensions**. A further search improved the listed counts in [33D, 34D and 35D](#kissing-numbers).
 
 ## Method
@@ -51,13 +53,13 @@ The [LoopOPT experiment](assets/kissing-numbers/earlier-runs.md) used this loop 
 
 <a name="verified-kissing-configurations"></a>
 
-LoopOPT exceeded Known Best in three dimensions, with **442,530 points in 33D** (+144), **456,534 in 34D** (+64) and **482,204 in 35D** (+176). Independent integer checks verified every pair in these three configurations.
+LoopOPT improved the reference lower bounds in four dimensions, with **442,530 points in 33D** (+144), **456,534 in 34D** (+64), **482,204 in 35D** (+176) and **7,672,849 in 45D** (+3). Independent integer checks verified every pair in all four configurations.
 
-![Kissing number lower bounds in dimensions 11–48. The configurations exceed the reference in 33D–35D and match it in the other 35 dimensions shown.](assets/kissing-numbers/kissing-11-48-verified.png)
+![Kissing number lower bounds in dimensions 11–48. LoopOPT exceeds the reference in 33D–35D and 45D and matches it in the other 34 dimensions shown.](assets/kissing-numbers/kissing-11-48-verified.png)
 
 <a name="before-the-december-29-update"></a>
 
-**Latest** · [Before the Dec 29, 2026 update (≈2 p.m. Beijing time)](assets/kissing-numbers/kissing-before-cohn-update-2026-12-29.png) · [Full comparison and sources](assets/kissing-numbers/comparison.md)
+[45D verification package](https://github.com/YUYING07/LoopOPT/releases/download/kissing-45d-7672849/LoopOPT-45D-7672849.zip) · [Figure (PDF)](assets/kissing-numbers/kissing-11-48-verified.pdf) · [Full comparison and sources](assets/kissing-numbers/comparison.md) · [Before the Dec 29, 2026 update](assets/kissing-numbers/kissing-before-cohn-update-2026-12-29.png)
 
 *Known Best uses the higher of [Henry Cohn’s December 29, 2026 lower bounds](https://cohn.mit.edu/kissing-numbers/) and [Alexey Kravatskiy’s 31D–35D results](https://github.com/alexlegeartis/KissingNumbers/tree/67c6e384f2daab9614de948d7a1f05c0234ee72e/verifications/improved/dim31-35-e8-exchanges) where both are available.*
 
